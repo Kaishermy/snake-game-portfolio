@@ -1,0 +1,177 @@
+﻿  Button.cpp
+  Classic.cpp
+  Escalation.cpp
+  GameMode.cpp
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:             T=unsigned int
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         and
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:             T=unsigned int
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         and
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(104,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(130,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  main.cpp
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(13,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,49): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,49): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,49): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,49): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,49): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,32): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,32): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,32): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,32): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(21,32): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,44): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,44): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,44): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,35): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,35): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,35): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,35): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,35): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,51): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,51): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,51): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,51): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,51): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,34): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,34): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,34): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,34): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,34): warning C4244:         ]
+  Roguelite.cpp
+  Sounds.cpp
+  Square.cpp
+  Generating Code...
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::String::String(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::locale const &)" (??0String@sf@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVlocale@3@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::String::String(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &,class std::locale const &)" (??0String@sf@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVlocale@3@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: static class sf::Vector2<int> __cdecl sf::Mouse::getPosition(class sf::WindowBase const &)" (?getPosition@Mouse@sf@@SA?AV?$Vector2@H@2@AEBVWindowBase@2@@Z) referenced in function "public: void __cdecl Button::update(class sf::Event &,class sf::RenderWindow &)" (?update@Button@@QEAAXAEAVEvent@sf@@AEAVRenderWindow@3@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: virtual __cdecl sf::Transformable::~Transformable(void)" (??1Transformable@sf@@UEAA@XZ) referenced in function "public: virtual __cdecl sf::Text::~Text(void)" (??1Text@sf@@UEAA@XZ)
+GameMode.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Transformable::~Transformable(void)" (??1Transformable@sf@@UEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Transformable::~Transformable(void)" (??1Transformable@sf@@UEAA@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::setPosition(float,float)" (?setPosition@Transformable@sf@@QEAAXMM@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::setPosition(class sf::Vector2<float> const &)" (?setPosition@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Transformable::setPosition(class sf::Vector2<float> const &)" (?setPosition@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Transformable::setPosition(class sf::Vector2<float> const &)" (?setPosition@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::setOrigin(float,float)" (?setOrigin@Transformable@sf@@QEAAXMM@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: class sf::Vector2<float> const & __cdecl sf::Transformable::getPosition(void)const " (?getPosition@Transformable@sf@@QEBAAEBV?$Vector2@M@2@XZ) referenced in function "public: void __cdecl Button::update(class sf::Event &,class sf::RenderWindow &)" (?update@Button@@QEAAXAEAVEvent@sf@@AEAVRenderWindow@3@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::move(float,float)" (?move@Transformable@sf@@QEAAXMM@Z) referenced in function "public: void __cdecl Button::offsetText(float,float)" (?offsetText@Button@@QEAAXMM@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Color::Color(void)" (??0Color@sf@@QEAA@XZ) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(void)" (??0Color@sf@@QEAA@XZ)
+Square.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(unsigned char,unsigned char,unsigned char,unsigned char)" (??0Color@sf@@QEAA@EEEE@Z)
+Button.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(unsigned char,unsigned char,unsigned char,unsigned char)" (??0Color@sf@@QEAA@EEEE@Z)
+Escalation.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(unsigned char,unsigned char,unsigned char,unsigned char)" (??0Color@sf@@QEAA@EEEE@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(unsigned char,unsigned char,unsigned char,unsigned char)" (??0Color@sf@@QEAA@EEEE@Z)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Color::Color(unsigned char,unsigned char,unsigned char,unsigned char)" (??0Color@sf@@QEAA@EEEE@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: virtual __cdecl sf::Shape::~Shape(void)" (??1Shape@sf@@UEAA@XZ) referenced in function "public: virtual __cdecl sf::RectangleShape::~RectangleShape(void)" (??1RectangleShape@sf@@UEAA@XZ)
+GameMode.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Shape::~Shape(void)" (??1Shape@sf@@UEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Shape::~Shape(void)" (??1Shape@sf@@UEAA@XZ)
+Square.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Shape::~Shape(void)" (??1Shape@sf@@UEAA@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Shape::setFillColor(class sf::Color const &)" (?setFillColor@Shape@sf@@QEAAXAEBVColor@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Shape::setFillColor(class sf::Color const &)" (?setFillColor@Shape@sf@@QEAAXAEBVColor@2@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Shape::setFillColor(class sf::Color const &)" (?setFillColor@Shape@sf@@QEAAXAEBVColor@2@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Shape::setOutlineColor(class sf::Color const &)" (?setOutlineColor@Shape@sf@@QEAAXAEBVColor@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Shape::setOutlineColor(class sf::Color const &)" (?setOutlineColor@Shape@sf@@QEAAXAEBVColor@2@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Shape::setOutlineThickness(float)" (?setOutlineThickness@Shape@sf@@QEAAXM@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Shape::setOutlineThickness(float)" (?setOutlineThickness@Shape@sf@@QEAAXM@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getLocalBounds(void)const " (?getLocalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Roguelite.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getGlobalBounds(void)const " (?getGlobalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ)
+Button.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getGlobalBounds(void)const " (?getGlobalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ)
+Classic.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getGlobalBounds(void)const " (?getGlobalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ)
+Escalation.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getGlobalBounds(void)const " (?getGlobalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ)
+GameMode.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Shape::getGlobalBounds(void)const " (?getGlobalBounds@Shape@sf@@QEBA?AV?$Rect@M@2@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Font::Font(void)" (??0Font@sf@@QEAA@XZ) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Font::Font(void)" (??0Font@sf@@QEAA@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Font::~Font(void)" (??1Font@sf@@QEAA@XZ) referenced in function "int `public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)'::`1'::dtor$2" (?dtor$2@?0???0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@4HA)
+GameMode.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Font::~Font(void)" (??1Font@sf@@QEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Font::~Font(void)" (??1Font@sf@@QEAA@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: bool __cdecl sf::Font::loadFromFile(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?loadFromFile@Font@sf@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::Font::loadFromFile(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?loadFromFile@Font@sf@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::RectangleShape::RectangleShape(class sf::Vector2<float> const &)" (??0RectangleShape@sf@@QEAA@AEBV?$Vector2@M@1@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::RectangleShape::RectangleShape(class sf::Vector2<float> const &)" (??0RectangleShape@sf@@QEAA@AEBV?$Vector2@M@1@@Z)
+Square.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::RectangleShape::RectangleShape(class sf::Vector2<float> const &)" (??0RectangleShape@sf@@QEAA@AEBV?$Vector2@M@1@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Text::Text(void)" (??0Text@sf@@QEAA@XZ) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Text::Text(void)" (??0Text@sf@@QEAA@XZ)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Text::setString(class sf::String const &)" (?setString@Text@sf@@QEAAXAEBVString@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Text::setFont(class sf::Font const &)" (?setFont@Text@sf@@QEAAXAEBVFont@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Text::setCharacterSize(unsigned int)" (?setCharacterSize@Text@sf@@QEAAXI@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Text::setFillColor(class sf::Color const &)" (?setFillColor@Text@sf@@QEAAXAEBVColor@2@@Z) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+Button.obj : error LNK2019: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Text::getLocalBounds(void)const " (?getLocalBounds@Text@sf@@QEBA?AV?$Rect@M@2@XZ) referenced in function "public: __cdecl Button::Button(class sf::Vector2<float>,class sf::Vector2<float>,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (??0Button@@QEAA@V?$Vector2@M@sf@@0V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Text::getLocalBounds(void)const " (?getLocalBounds@Text@sf@@QEBA?AV?$Rect@M@2@XZ)
+Classic.obj : error LNK2019: unresolved external symbol "public: bool __cdecl sf::WindowBase::isOpen(void)const " (?isOpen@WindowBase@sf@@QEBA_NXZ) referenced in function "public: virtual void __cdecl Classic::gameLoop(void)" (?gameLoop@Classic@@UEAAXXZ)
+Escalation.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::isOpen(void)const " (?isOpen@WindowBase@sf@@QEBA_NXZ)
+main.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::isOpen(void)const " (?isOpen@WindowBase@sf@@QEBA_NXZ)
+Roguelite.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::isOpen(void)const " (?isOpen@WindowBase@sf@@QEBA_NXZ)
+Classic.obj : error LNK2019: unresolved external symbol "public: bool __cdecl sf::WindowBase::pollEvent(class sf::Event &)" (?pollEvent@WindowBase@sf@@QEAA_NAEAVEvent@2@@Z) referenced in function "public: virtual void __cdecl Classic::gameLoop(void)" (?gameLoop@Classic@@UEAAXXZ)
+Escalation.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::pollEvent(class sf::Event &)" (?pollEvent@WindowBase@sf@@QEAA_NAEAVEvent@2@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::pollEvent(class sf::Event &)" (?pollEvent@WindowBase@sf@@QEAA_NAEAVEvent@2@@Z)
+Roguelite.obj : error LNK2001: unresolved external symbol "public: bool __cdecl sf::WindowBase::pollEvent(class sf::Event &)" (?pollEvent@WindowBase@sf@@QEAA_NAEAVEvent@2@@Z)
+Classic.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Window::setFramerateLimit(unsigned int)" (?setFramerateLimit@Window@sf@@QEAAXI@Z) referenced in function "public: virtual void __cdecl Classic::gameLoop(void)" (?gameLoop@Classic@@UEAAXXZ)
+Escalation.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Window::setFramerateLimit(unsigned int)" (?setFramerateLimit@Window@sf@@QEAAXI@Z)
+main.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Window::setFramerateLimit(unsigned int)" (?setFramerateLimit@Window@sf@@QEAAXI@Z)
+Roguelite.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Window::setFramerateLimit(unsigned int)" (?setFramerateLimit@Window@sf@@QEAAXI@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::String::String(char const *,class std::locale const &)" (??0String@sf@@QEAA@PEBDAEBVlocale@std@@@Z) referenced in function "public: __cdecl GameMode::GameMode(class sf::RenderWindow &,class sf::Font &,class sf::Text &)" (??0GameMode@@QEAA@AEAVRenderWindow@sf@@AEAVFont@2@AEAVText@2@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::String::String(char const *,class std::locale const &)" (??0String@sf@@QEAA@PEBDAEBVlocale@std@@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::String::String(class sf::String const &)" (??0String@sf@@QEAA@AEBV01@@Z) referenced in function "public: __cdecl sf::Text::Text(class sf::Text &&)" (??0Text@sf@@QEAA@$$QEAV01@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: class sf::String & __cdecl sf::String::operator=(class sf::String const &)" (??4String@sf@@QEAAAEAV01@AEBV01@@Z) referenced in function "public: class sf::Text & __cdecl sf::Text::operator=(class sf::Text &&)" (??4Text@sf@@QEAAAEAV01@$$QEAV01@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Window::display(void)" (?display@Window@sf@@QEAAXXZ) referenced in function "public: bool __cdecl GameMode::lossRoutine(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?lossRoutine@GameMode@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Window::display(void)" (?display@Window@sf@@QEAAXXZ)
+GameMode.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::setOrigin(class sf::Vector2<float> const &)" (?setOrigin@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z) referenced in function "public: class sf::Text __cdecl GameMode::centerText(class sf::Text,class sf::RenderWindow &)" (?centerText@GameMode@@QEAA?AVText@sf@@V23@AEAVRenderWindow@3@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Transformable::move(class sf::Vector2<float> const &)" (?move@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z) referenced in function "public: __cdecl GameMode::GameMode(class sf::RenderWindow &,class sf::Font &,class sf::Text &)" (??0GameMode@@QEAA@AEAVRenderWindow@sf@@AEAVFont@2@AEAVText@2@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::Transformable::move(class sf::Vector2<float> const &)" (?move@Transformable@sf@@QEAAXAEBV?$Vector2@M@2@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "private: virtual void __cdecl sf::VertexArray::draw(class sf::RenderTarget &,class sf::RenderStates)const " (?draw@VertexArray@sf@@EEBAXAEAVRenderTarget@2@VRenderStates@2@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::RenderTarget::clear(class sf::Color const &)" (?clear@RenderTarget@sf@@QEAAXAEBVColor@2@@Z) referenced in function "public: bool __cdecl GameMode::lossRoutine(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?lossRoutine@GameMode@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::RenderTarget::clear(class sf::Color const &)" (?clear@RenderTarget@sf@@QEAAXAEBVColor@2@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::RenderTarget::draw(class sf::Drawable const &,class sf::RenderStates const &)" (?draw@RenderTarget@sf@@QEAAXAEBVDrawable@2@AEBVRenderStates@2@@Z) referenced in function "public: bool __cdecl GameMode::lossRoutine(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?lossRoutine@GameMode@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: void __cdecl sf::RenderTarget::draw(class sf::Drawable const &,class sf::RenderStates const &)" (?draw@RenderTarget@sf@@QEAAXAEBVDrawable@2@AEBVRenderStates@2@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Text::Text(class sf::String const &,class sf::Font const &,unsigned int)" (??0Text@sf@@QEAA@AEBVString@1@AEBVFont@1@I@Z) referenced in function "public: __cdecl GameMode::GameMode(class sf::RenderWindow &,class sf::Font &,class sf::Text &)" (??0GameMode@@QEAA@AEAVRenderWindow@sf@@AEAVFont@2@AEAVText@2@@Z)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::Text::Text(class sf::String const &,class sf::Font const &,unsigned int)" (??0Text@sf@@QEAA@AEBVString@1@AEBVFont@1@I@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: class sf::Rect<float> __cdecl sf::Text::getGlobalBounds(void)const " (?getGlobalBounds@Text@sf@@QEBA?AV?$Rect@M@2@XZ) referenced in function "public: class sf::Text __cdecl GameMode::centerText(class sf::Text,class sf::RenderWindow &)" (?centerText@GameMode@@QEAA?AVText@sf@@V23@AEAVRenderWindow@3@@Z)
+GameMode.obj : error LNK2001: unresolved external symbol "private: virtual void __cdecl sf::Text::draw(class sf::RenderTarget &,class sf::RenderStates)const " (?draw@Text@sf@@EEBAXAEAVRenderTarget@2@VRenderStates@2@@Z)
+GameMode.obj : error LNK2019: unresolved external symbol "public: virtual __cdecl sf::Sound::~Sound(void)" (??1Sound@sf@@UEAA@XZ) referenced in function "public: __cdecl Sounds::~Sounds(void)" (??1Sounds@@QEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Sound::~Sound(void)" (??1Sound@sf@@UEAA@XZ)
+Sounds.obj : error LNK2001: unresolved external symbol "public: virtual __cdecl sf::Sound::~Sound(void)" (??1Sound@sf@@UEAA@XZ)
+GameMode.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::SoundBuffer::~SoundBuffer(void)" (??1SoundBuffer@sf@@QEAA@XZ) referenced in function "public: __cdecl Sounds::~Sounds(void)" (??1Sounds@@QEAA@XZ)
+main.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::SoundBuffer::~SoundBuffer(void)" (??1SoundBuffer@sf@@QEAA@XZ)
+Sounds.obj : error LNK2001: unresolved external symbol "public: __cdecl sf::SoundBuffer::~SoundBuffer(void)" (??1SoundBuffer@sf@@QEAA@XZ)
+GameMode.obj : error LNK2001: unresolved external symbol "public: static class sf::RenderStates const sf::RenderStates::Default" (?Default@RenderStates@sf@@2V12@B)
+main.obj : error LNK2001: unresolved external symbol "public: static class sf::RenderStates const sf::RenderStates::Default" (?Default@RenderStates@sf@@2V12@B)
+GameMode.obj : error LNK2001: unresolved external symbol "public: static class sf::Color const sf::Color::Black" (?Black@Color@sf@@2V12@B)
+main.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::VideoMode::VideoMode(void)" (??0VideoMode@sf@@QEAA@XZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: virtual void __cdecl sf::Window::close(void)" (?close@Window@sf@@UEAAXXZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::RenderWindow::RenderWindow(class sf::VideoMode,class sf::String const &,unsigned int,struct sf::ContextSettings const &)" (??0RenderWindow@sf@@QEAA@VVideoMode@1@AEBVString@1@IAEBUContextSettings@1@@Z) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: virtual __cdecl sf::RenderWindow::~RenderWindow(void)" (??1RenderWindow@sf@@UEAA@XZ) referenced in function main
+main.obj : error LNK2019: unresolved external symbol "public: virtual class sf::Vector2<unsigned int> __cdecl sf::RenderWindow::getSize(void)const " (?getSize@RenderWindow@sf@@UEBA?AV?$Vector2@I@2@XZ) referenced in function main
+Sounds.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::SoundSource::setVolume(float)" (?setVolume@SoundSource@sf@@QEAAXM@Z) referenced in function "public: __cdecl Sounds::Sounds(void)" (??0Sounds@@QEAA@XZ)
+Sounds.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::Sound::Sound(void)" (??0Sound@sf@@QEAA@XZ) referenced in function "public: __cdecl Sounds::Sounds(void)" (??0Sounds@@QEAA@XZ)
+Sounds.obj : error LNK2019: unresolved external symbol "public: void __cdecl sf::Sound::setBuffer(class sf::SoundBuffer const &)" (?setBuffer@Sound@sf@@QEAAXAEBVSoundBuffer@2@@Z) referenced in function "public: __cdecl Sounds::Sounds(void)" (??0Sounds@@QEAA@XZ)
+Sounds.obj : error LNK2019: unresolved external symbol "public: __cdecl sf::SoundBuffer::SoundBuffer(void)" (??0SoundBuffer@sf@@QEAA@XZ) referenced in function "public: __cdecl Sounds::Sounds(void)" (??0Sounds@@QEAA@XZ)
+Sounds.obj : error LNK2019: unresolved external symbol "public: bool __cdecl sf::SoundBuffer::loadFromFile(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?loadFromFile@SoundBuffer@sf@@QEAA_NAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) referenced in function "public: __cdecl Sounds::Sounds(void)" (??0Sounds@@QEAA@XZ)
+C:\SFML\SFML-2.6.1\lib\sfml-window-s-d.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\sfml-graphics-s-d.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\sfml-audio-s-d.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\sfml-system-s-d.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\sfml-main-d.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\openal32.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\freetype.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\flac.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\vorbisenc.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\vorbisfile.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\vorbis.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\SFML\SFML-2.6.1\lib\ogg.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\Users\kaish\source\repos\Snake\x64\Debug\Snake.exe : fatal error LNK1120: 55 unresolved externals

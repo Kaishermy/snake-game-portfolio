@@ -1,0 +1,74 @@
+﻿  Button.cpp
+  Classic.cpp
+C:\Users\kaish\source\repos\Snake\Snake\Classic.cpp(80,22): warning C4018: '<': signed/unsigned mismatch
+  Escalation.cpp
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(84,22): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(117,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(119,10): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(126,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(128,10): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(135,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(137,10): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(144,21): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\Escalation.cpp(146,10): warning C4018: '<': signed/unsigned mismatch
+  GameMode.cpp
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:             T=unsigned int
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         and
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,74): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:             T=unsigned int
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         and
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(8,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(81,18): warning C4018: '>': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(210,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(225,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\kaish\source\repos\Snake\Snake\GameMode.cpp(227,9): warning C4018: '<': signed/unsigned mismatch
+  Roguelite.cpp
+C:\Users\kaish\source\repos\Snake\Snake\Roguelite.cpp(80,22): warning C4018: '<': signed/unsigned mismatch
+  Sounds.cpp
+  Square.cpp
+  main.cpp
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(13,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,49): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,49): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,49): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,49): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,49): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,32): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,32): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,32): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,32): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(22,32): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,44): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,44): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,44): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,44): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,44): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,35): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,35): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,35): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,35): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(23,35): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,51): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,51): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,51): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,51): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,51): warning C4244:         ]
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,34): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,34): warning C4244:         with
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,34): warning C4244:         [
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,34): warning C4244:             T=float
+C:\Users\kaish\source\repos\Snake\Snake\main.cpp(24,34): warning C4244:         ]
+  Generating Code...
+  Snake.vcxproj -> C:\Users\kaish\source\repos\Snake\Debug\Snake.exe
